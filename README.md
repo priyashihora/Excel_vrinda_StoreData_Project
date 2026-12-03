@@ -311,8 +311,8 @@ MIT License — Free to use, modify, and distribute with attribution.
 
 ### Priya Shihora
 
-[![GitHub](https://img.shields.io/badge/GitHub-priyashihora012-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyashihora012)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priya-shihora-b44349318)
+[![GitHub](https://img.shields.io/badge/GitHub-priyashihora012-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyashihora)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyashihora/)
 
 > *"Every dataset has a story — the job of an analyst is to find it and tell it clearly."*
 
