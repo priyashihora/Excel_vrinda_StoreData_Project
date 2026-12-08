@@ -91,7 +91,7 @@ The goal is to demonstrate **practical data analysis and dashboard design skills
 │
 ├── 🖼️ images/
 │   ├── Dataset.png               ← Raw dataset preview
-│   └── Dashboard.png             ← Final Store Annual Report dashboard
+│   └── Dashboard-analysis.png             ← Final Store Annual Report dashboard
 │
 └── 📄 README.md                  ← Project documentation
 ```
@@ -238,7 +238,7 @@ The **Store Annual Report 2022** dashboard combines all six charts with three sl
 
 <div align="center">
 
-<img src="images/Dashboard.png" alt="Store Annual Report 2022 Excel dashboard" width="100%">
+<img src="images/Dashboard-analysis.png" alt="Store Annual Report 2022 Excel dashboard" width="100%">
 
 *Store Annual Report 2022 — six charts, slicers, timeline and business insights*
 
